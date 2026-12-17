@@ -1,0 +1,22 @@
+[
+  {"q": "How do teachers mark attendance?", "source": "attendance.md"},
+  {"q": "What time does attendance get locked?", "source": "attendance.md"},
+  {"q": "How can a teacher correct an attendance mistake after it is locked?", "source": "attendance.md"},
+  {"q": "Which students are flagged for low attendance?", "source": "attendance.md"},
+  {"q": "My payment was deducted but shows pending, what should I do?", "source": "fees.md"},
+  {"q": "How much is the late fee?", "source": "fees.md"},
+  {"q": "Who can apply a sibling concession on fees?", "source": "fees.md"},
+  {"q": "Which payment methods are supported for school fees?", "source": "fees.md"},
+  {"q": "Who can publish exam results?", "source": "exams.md"},
+  {"q": "What is the pass mark for a subject?", "source": "exams.md"},
+  {"q": "What grade is 85 percent?", "source": "exams.md"},
+  {"q": "How do I change a mark after results are published?", "source": "exams.md"},
+  {"q": "I forgot my password, how do I reset it?", "source": "accounts.md"},
+  {"q": "How long is the one-time code valid?", "source": "accounts.md"},
+  {"q": "How do I add a second child to my parent account?", "source": "accounts.md"},
+  {"q": "What can a student see in the portal?", "source": "accounts.md"},
+  {"q": "When can I track the school bus live?", "source": "transport.md"},
+  {"q": "How does a parent apply for leave for a student?", "source": "transport.md"},
+  {"q": "How long are school notices archived?", "source": "transport.md"},
+  {"q": "Who approves leave longer than five days?", "source": "transport.md"}
+]

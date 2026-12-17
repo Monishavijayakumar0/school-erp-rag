@@ -1,0 +1,4 @@
+chromadb>=0.5
+google-genai>=1.0
+numpy
+pytest
